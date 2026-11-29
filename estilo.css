@@ -65,43 +65,9 @@ img {
     width: min(92vw, 1100px);
     font-family: monospace;
     font-size: clamp(14px, 2vw, 30px);
-    line-height: 1.35;
-}
-
-@media screen and (max-width: 600px) {
-
-    .texto {
-        top: 18vh;
-        width: 88vw;
-        font-size: clamp(13px, 3.5vw, 18px);
-        line-height: 1.4;
-    }
-
-    .linea {
-        white-space: normal;
-        overflow-wrap: break-word;
-    }
 
 }
 
-
-
-@media screen and (max-width: 900px) {
-
-    .texto {
-        top: 20vh;
-        width: 90vw;
-        font-size: clamp(14px, 2.5vw, 22px);
-    }
-
-    .linea {
-        white-space: normal;
-        width: 100%;
-        overflow: visible;
-        animation: none;
-    }
-
-}
 .linea {
     display: block;
     width: 0;
@@ -205,4 +171,43 @@ img {
     to {
         transform: translateY(110vh);
     }
+}
+
+@media screen and (max-width: 600px) {
+
+    .cuadrado {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .texto {
+        position: absolute;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        width: 86%;
+        max-width: 86%;
+
+        font-size: clamp(13px, 3.5vw, 18px);
+        line-height: 1.4;
+
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .texto .linea {
+        display: block;
+
+        width: 100%;
+        max-width: 100%;
+
+        white-space: normal;
+        overflow: visible;
+        overflow-wrap: break-word;
+
+        animation: none;
+    }
+
 }
