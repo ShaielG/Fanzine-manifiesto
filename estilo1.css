@@ -1,0 +1,101 @@
+   body {
+   background-color: #f30000;
+}
+
+.video-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.boton {
+    display: inline-block;
+    background-color: rgb(206, 251, 3);
+    color: black;
+    padding: 2px 25px;
+    text-decoration: none;
+    border: 1px solid black;
+    cursor: pointer;
+    font-family: monospace;
+}
+
+.linea1 {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    font-family: monospace;
+    padding: 10px;
+    font-size: 40px;
+    text-align: center;
+    width: 700px;
+}
+
+.cuadrado {
+    position: absolute;
+    width: 80vw;
+    height: 50vh;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(223, 200, 200);
+    animation-duration: 4s;
+    
+}
+
+.posicion2 {
+   position: absolute;
+   font-size: 50px;
+   top: 95%;
+   left: 49%;
+   transform: translate(-50%, -50%);
+   z-index: 0;
+}
+
+
+.carta {
+    width: 60px;
+    height: auto;
+    position: fixed;
+    top: -100px;
+    z-index: 9999;
+    cursor: pointer;
+    animation: caida linear infinite;
+}
+
+.carta1 {
+    left: 15%;
+    animation-duration: 4s;
+}
+
+.carta2 {
+    left: 35%;
+    animation-duration: 6s;
+    animation-delay: -2s;
+}
+
+.carta3 {
+    left: 60%;
+    animation-duration: 5s;
+    animation-delay: -3s;
+}
+
+.carta4 {
+    left: 85%;
+    animation-duration: 7s;
+    animation-delay: -1s;
+}
+
+@keyframes caida {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(110vh);
+    }
+}
