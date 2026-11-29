@@ -59,13 +59,49 @@ img {
    --animate-duration: 5s;
     color: white;
     position: absolute;
-    top: 200px;
+    top: clamp(120px, 22vh, 200px);
     left: 50%;
     transform: translateX(-50%);
+    width: min(92vw, 1100px);
     font-family: monospace;
-    font-size: 30px;
+    font-size: clamp(14px, 2vw, 30px);
+    line-height: 1.35;
 }
 
+@media screen and (max-width: 600px) {
+
+    .texto {
+        top: 18vh;
+        width: 88vw;
+        font-size: clamp(13px, 3.5vw, 18px);
+        line-height: 1.4;
+    }
+
+    .linea {
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+}
+
+
+
+@media screen and (max-width: 900px) {
+
+    .texto {
+        top: 20vh;
+        width: 90vw;
+        font-size: clamp(14px, 2.5vw, 22px);
+    }
+
+    .linea {
+        white-space: normal;
+        width: 100%;
+        overflow: visible;
+        animation: none;
+    }
+
+}
 .linea {
     display: block;
     width: 0;
