@@ -35,7 +35,7 @@
     width: 100%;
     padding: 0 7%;
     box-sizing: border-box;
-    font-size: clamp(17px, 3vw, 28px);
+    font-size: clamp(17px, 3vw, 23px);
     font-family: monospace;
     text-align: center;
     line-height: 1.4;
