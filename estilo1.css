@@ -24,16 +24,22 @@
 }
 
 .linea1 {
-    position: fixed;
+    color: rgb(0, 0, 0);
+    position: absolute;
     top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 10;
+    left: 0;
+    right: 0;
+
+    transform: translateY(-50%);
+
+    width: 100%;
+    padding: 0 7%;
+    box-sizing: border-box;
+    font-size: clamp(17px, 3vw, 28px);
     font-family: monospace;
-    padding: 10px;
-    font-size: 40px;
     text-align: center;
-    width: 700px;
+    line-height: 1.4;
+}
 }
 
 .cuadrado {
