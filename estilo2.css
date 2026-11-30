@@ -41,16 +41,3 @@
     justify-content: center;
     align-items: center;
 }
-
-.cuadrado {
-    width: 1000px;
-    height: 350px;
-    background-color: rgb(8, 235, 27);
-}
-
-.imagen4 {
-    position: absolute;
-    width:300px;
-    height: auto;
-    z-index: 2;
-}
