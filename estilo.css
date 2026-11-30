@@ -92,6 +92,8 @@ img {
 .linea5 { animation-delay: 12s; }
 .linea6 { animation-delay: 15s; }
 
+
+
 @keyframes escribir {
     from {
         clip-path: inset(0 100% 0 0);
