@@ -14,7 +14,14 @@
 
 
 .boton {
-    display: inline-block;
+    position: fixed !important;
+    top: 10px !important;
+    : 10px !important;
+    z-index: 9999;
+
+    display: block;
+    width: fit-content;
+
     background-color: rgb(206, 251, 3);
     color: black;
     padding: 2px 25px;
