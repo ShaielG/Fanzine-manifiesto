@@ -56,24 +56,33 @@ img {
 
 
 .texto {
-   --animate-duration: 5s;
+    --animate-duration: 5s;
+
     color: white;
     position: absolute;
-    top: clamp(120px, 22vh, 200px);
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(92vw, 1100px);
-    font-family: monospace;
-    font-size: clamp(14px, 2vw, 30px);
+    top: 50%;
+    left: 0;
+    right: 0;
 
+    transform: translateY(-50%);
+
+    width: 100%;
+    padding: 0 7%;
+    box-sizing: border-box;
+    font-size: clamp(17px, 3vw, 28px);
+    font-family: monospace;
+    text-align: center;
+    line-height: 1.4;
 }
 
 .linea {
     display: block;
-    width: 0;
-    white-space: nowrap;
+    width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
     overflow: hidden;
-    animation: escribir 3s steps(50) forwards;
+
+    animation: escribir 3s steps(50) both;
 }
 
 .linea1 { animation-delay: 0s; }
@@ -84,8 +93,13 @@ img {
 .linea6 { animation-delay: 15s; }
 
 @keyframes escribir {
-    from { width: 0; }
-    to { width: 100%; }
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
 }
 
 .radioactivos {
@@ -172,42 +186,31 @@ img {
         transform: translateY(110vh);
     }
 }
-
 @media screen and (max-width: 600px) {
 
-    .cuadrado {
-        position: relative;
-        overflow: hidden;
-    }
-
     .texto {
-        position: absolute;
-
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-
-        width: 86%;
-        max-width: 86%;
+        width: 88%;
+        max-width: 88%;
 
         font-size: clamp(13px, 3.5vw, 18px);
         line-height: 1.4;
-
-        text-align: center;
-        box-sizing: border-box;
     }
 
-    .texto .linea {
+    .linea {
         display: block;
-
         width: 100%;
-        max-width: 100%;
-
         white-space: normal;
         overflow: visible;
         overflow-wrap: break-word;
+    }
 
-        animation: none;
+    .cuadrado {
+        width: 85vw;
+        height: 55vh;
+
+        max-width: none;
+        max-height: none;
     }
 
 }
+
